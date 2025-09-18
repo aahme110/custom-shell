@@ -1,0 +1,10 @@
+bin
+customshell
+customshell.c
+input.txt
+makefile
+manual
+output.txt
+src
+utility.c
+utility.h
